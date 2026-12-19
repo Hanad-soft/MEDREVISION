@@ -1,0 +1,8 @@
+{
+  "name": "MEDREVISION — Next-Generation Medical Education",
+  "short_name": "MEDREVISION",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#12365A",
+  "theme_color": "#12365A"
+}
